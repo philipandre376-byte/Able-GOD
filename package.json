@@ -1,0 +1,15 @@
+{
+  "name": "nitrosend",
+  "version": "2.0.0",
+  "private": true,
+  "description": "NitroSend by MeshCode: free Shopify store analysis and personalized cold email outreach tool for Shopify freelancers.",
+  "scripts": {
+    "build": "node scripts/seo-build.mjs"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^8.2.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

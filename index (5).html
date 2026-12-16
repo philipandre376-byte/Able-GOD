@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Shopify Store Audit Tool: Check Any Store in 15 Seconds | NitroSend</title>
+<meta name="description" content="Free Shopify store audit: check product photos, video, reviews, mobile speed, product pages, email signup, tracking and seasonal readiness for any Shopify store. No login needed.">
+<link rel="canonical" href="__SITE_URL__/free-store-audit/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="MeshCode">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NitroSend">
+<meta property="og:title" content="Free Shopify Store Audit Tool: Check Any Store in 15 Seconds | NitroSend">
+<meta property="og:description" content="Free Shopify store audit: check product photos, video, reviews, mobile speed, product pages, email signup, tracking and seasonal readiness for any Shopify store. No login needed.">
+<meta property="og:url" content="__SITE_URL__/free-store-audit/">
+<meta property="og:image" content="__SITE_URL__/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@meshcode2">
+<meta name="twitter:title" content="Free Shopify Store Audit Tool: Check Any Store in 15 Seconds | NitroSend">
+<meta name="twitter:description" content="Free Shopify store audit: check product photos, video, reviews, mobile speed, product pages, email signup, tracking and seasonal readiness for any Shopify store. No login needed.">
+<meta name="twitter:image" content="__SITE_URL__/assets/og.png">
+<meta name="theme-color" content="#07090D">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Chakra+Petch:ital,wght@0,600;0,700;1,700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/nitro.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "NitroSend Free Shopify Store Audit", "url": "__SITE_URL__/free-store-audit/", "applicationCategory": "BusinessApplication", "operatingSystem": "Web browser", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Organization", "name": "MeshCode", "url": "__SITE_URL__/about/", "sameAs": ["https://x.com/meshcode2"]}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the Shopify store audit really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can run a few audits per hour without an account. Sign up for NitroSend to analyze unlimited stores."}}, {"@type": "Question", "name": "Do I need access to the store?", "acceptedAnswer": {"@type": "Answer", "text": "No. The audit only reads the public storefront that any visitor can see. No login, app or permissions are needed."}}, {"@type": "Question", "name": "Can I audit my own Shopify store?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Store owners use it to find quick wins on photos, video, reviews, speed, email signup and seasonal readiness."}}, {"@type": "Question", "name": "How is the speed result measured?", "acceptedAnswer": {"@type": "Answer", "text": "The audit estimates mobile speed from server response time, page weight, app scripts and render-blocking code. For an exact score, also check Google PageSpeed Insights."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "__SITE_URL__/"}, {"@type": "ListItem", "position": 2, "name": "Free store audit", "item": "__SITE_URL__/free-store-audit/"}]}</script>
+</head>
+<body>
+<a class="sr-skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="container">
+    <a class="wordmark" href="/" aria-label="NitroSend home"><svg width="30" height="22" viewBox="0 0 30 22" fill="none" aria-hidden="true"><path d="M2 4h10M0 11h12M4 18h8" stroke="#22D3FF" stroke-width="2.4" stroke-linecap="round"/><path d="M15 2l13 9-13 9 4-9-4-9z" fill="url(#lg)"/><defs><linearGradient id="lg" x1="15" y1="2" x2="28" y2="20"><stop stop-color="#22D3FF"/><stop offset="1" stop-color="#7C5CFF"/></linearGradient></defs></svg><span><b>Nitro</b>Send</span></a>
+    <nav class="menu" aria-label="Main"><a href="/#features">Features</a><a href="/free-store-audit/" class="here">Free audit</a><a href="/shopify-services/">Services</a><a href="/guides/">Guides</a><a href="/about/">About</a><a class="cta-link" href="/app/">Open app</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="article">
+  <div class="container reading">
+    <div class="crumbs"><a href="/">Home</a> / Free store audit</div>
+    <h1>Free Shopify Store Audit</h1>
+    <p class="lead">Paste any Shopify store link to see what may be holding it back: photos, video, reviews, mobile speed, product pages, email signup, tracking, seasonal readiness and more. Results in about 15 seconds.</p>
+    <div class="tool">
+      <form id="auditForm">
+        <input id="auditUrl" type="text" inputmode="url" placeholder="storename.com" aria-label="Shopify store address" required>
+        <button class="button primary" id="auditGo" type="submit">Audit store</button>
+      </form>
+      <div class="note">Reads public pages only. A few free audits per hour. <a href="/app/">Sign up</a> for unlimited.</div>
+      <div class="err" id="auditErr" hidden></div>
+      <div class="report" id="auditOut"></div>
+    </div>
+
+    <h2>What the audit checks</h2>
+    <ul>
+      <li><b>Product photos and video</b>: how many photos your bestseller has, blurry or uneven images, and whether there's any video.</li>
+      <li><b>Product pages</b>: description length, product names, reviews and quick checkout buttons.</li>
+      <li><b>Mobile speed</b>: server response, page weight, app scripts and render-blocking code.</li>
+      <li><b>Design</b>: theme age, custom domain, homepage video and announcement bar.</li>
+      <li><b>Marketing</b>: email signup, bundles and upsells, Meta and TikTok tracking.</li>
+      <li><b>Seasonal readiness</b>: gift and holiday collections.</li>
+      <li><b>Google basics</b>: page descriptions, image alt text and product names.</li>
+    </ul>
+    <h2>Who uses it</h2>
+    <p>Store owners use the audit to find quick wins before a busy season. Shopify freelancers and agencies use it to understand a store before reaching out, then use <a href="/">NitroSend</a> to turn the findings into a short, personal email.</p>
+    <h2>Questions</h2>
+    <div class="faq"><details><summary>Is the Shopify store audit really free?</summary><p>Yes. You can run a few audits per hour without an account. Sign up for NitroSend to analyze unlimited stores.</p></details><details><summary>Do I need access to the store?</summary><p>No. The audit only reads the public storefront that any visitor can see. No login, app or permissions are needed.</p></details><details><summary>Can I audit my own Shopify store?</summary><p>Yes. Store owners use it to find quick wins on photos, video, reviews, speed, email signup and seasonal readiness.</p></details><details><summary>How is the speed result measured?</summary><p>The audit estimates mobile speed from server response time, page weight, app scripts and render-blocking code. For an exact score, also check Google PageSpeed Insights.</p></details></div>
+  </div>
+</section>
+<script>
+(function () {
+  var TEXT = {
+    no_video: ['No product video', 'Your bestseller has no video. Short clips of the product in use help shoppers decide.'],
+    few_photos_bestseller: ['Too few photos on your bestseller', 'Add more angles, close-ups and a lifestyle shot so shoppers can see what they get.'],
+    few_photos_catalog: ['Many products have few photos', 'A lot of products show only one or two images.'],
+    low_res: ['Blurry product photos', 'Many images are under 800px wide and look soft on phones.'],
+    mixed_ratios: ['Uneven photo sizes', 'Product images use different shapes, so collection pages look messy on mobile.'],
+    slow_mobile: ['Slow on mobile', 'The store looks slow to load on phones, where most shoppers browse.'],
+    app_bloat: ['Too many app scripts', 'Lots of app code loads before the homepage, slowing it down.'],
+    thin_desc_bestseller: ['Short bestseller description', "Your bestseller's description doesn't answer the questions shoppers have."],
+    thin_desc_catalog: ['Short product descriptions', 'Many product descriptions are under 50 words.'],
+    no_reviews: ['No reviews showing', 'Your bestseller shows no reviews. New visitors look for proof before ordering.'],
+    no_email_capture: ['No email signup', "There's no way for visitors to join your list and come back later."],
+    no_upsell: ['No bundles or add-ons', 'There is no easy way for shoppers to add a second item.'],
+    no_christmas: ['No gift or seasonal page', 'No gift guide or holiday collection was found.'],
+    no_pixels: ['No retargeting tracking', 'No Meta or TikTok tracking was found, so visitors cannot be reached again.'],
+    old_theme: ['Older theme', 'The store runs on an older Shopify theme that is slower and harder to update.'],
+    myshopify: ['Using a myshopify address', 'A custom domain looks more trustworthy at checkout.'],
+    sold_out: ['Lots of sold-out products', 'Many products show as sold out.'],
+    no_express: ['No quick checkout button', 'Shop Pay, Apple Pay or Google Pay buttons are missing on the product page.'],
+    weak_seo: ['Weak Google setup', 'Page descriptions or image alt text are missing.'],
+    weak_titles: ['Very short product names', 'Many product names are only one or two words.']
+  };
+  var $ = function (s) { return document.querySelector(s); };
+  var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+  $('#auditForm').addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var url = $('#auditUrl').value.trim();
+    if (!url) return;
+    $('#auditErr').hidden = true; $('#auditOut').innerHTML = '<p class="note">Reading the store… this takes about 15 seconds.</p>';
+    $('#auditGo').disabled = true;
+    fetch('/api/analyze?public=1&url=' + encodeURIComponent(url)).then(function (r) { return r.json(); }).then(function (a) {
+      $('#auditGo').disabled = false;
+      if (!a.ok) { $('#auditOut').innerHTML = ''; $('#auditErr').hidden = false; $('#auditErr').textContent = a.closed ? 'This store looks closed or not open yet.' : (a.error || 'Could not audit that store.'); return; }
+      var issues = (a.issues || []).filter(function (i) { return TEXT[i.key]; });
+      var pts = issues.reduce(function (s, i) { return s + Math.max(0, i.severity - 35); }, 0);
+      var score = Math.max(5, Math.min(99, Math.round(100 - pts / 4)));
+      var bs = a.bestseller || {};
+      var h = '<h2 style="margin:6px 0 2px">' + esc(a.storeName) + '</h2><div class="note">' + esc(a.domain) + (a.niche ? ' · ' + esc(a.niche) : '') + (a.country ? ' · ' + esc(a.country) : '') + '</div>';
+      h += '<div class="scores"><div class="score"><b>' + score + '</b><small>Overall</small></div><div class="score"><b>' + a.speed.score + '</b><small>Mobile speed (est.)</small></div><div class="score"><b>' + a.design.score + '</b><small>Design</small></div><div class="score"><b>' + esc(a.traffic.tier) + '</b><small>Est. traffic</small></div></div>';
+      if (bs.title) h += '<p class="note">Bestseller checked: <b>' + esc(bs.title) + '</b> · ' + bs.photos + ' photos · ' + (bs.videos ? 'has video' : 'no video') + ' · ' + bs.reviewCount + ' reviews</p>';
+      h += issues.length ? '<h3>' + issues.length + ' things to improve</h3>' + issues.map(function (i) { return '<div class="find ' + (i.severity >= 70 ? 'big' : '') + '"><b>' + esc(TEXT[i.key][0]) + '</b><p>' + esc(TEXT[i.key][1]) + '</p></div>'; }).join('') : '<h3>Nice work. No big problems found.</h3>';
+      h += '<div class="callout" style="margin-top:18px;text-align:left"><h3 style="margin-top:0">Are you a Shopify freelancer?</h3><p class="note" style="font-size:15px">NitroSend turns audits like this into short, personal emails for hundreds of stores, and sends each one in a single click.</p><a class="button primary" href="/app/">Try NitroSend free</a></div>';
+      $('#auditOut').innerHTML = h;
+    }).catch(function () { $('#auditGo').disabled = false; $('#auditOut').innerHTML = ''; $('#auditErr').hidden = false; $('#auditErr').textContent = 'Something went wrong. Please try again.'; });
+  });
+})();
+</script>
+</main>
+<footer class="foot">
+  <div class="container">
+    <div class="cols">
+      <div>
+        <a class="wordmark" href="/" style="display:inline-flex;margin-bottom:10px"><svg width="30" height="22" viewBox="0 0 30 22" fill="none" aria-hidden="true"><path d="M2 4h10M0 11h12M4 18h8" stroke="#22D3FF" stroke-width="2.4" stroke-linecap="round"/><path d="M15 2l13 9-13 9 4-9-4-9z" fill="url(#lg)"/><defs><linearGradient id="lg" x1="15" y1="2" x2="28" y2="20"><stop stop-color="#22D3FF"/><stop offset="1" stop-color="#7C5CFF"/></linearGradient></defs></svg><span><b>Nitro</b>Send</span></a>
+        <p style="margin:0">Free Shopify store analysis and personal outreach for Shopify freelancers, developers and agencies.</p>
+      </div>
+      <div><h4>Product</h4><a href="/#features">Features</a><a href="/free-store-audit/">Free store audit</a><a href="/shopify-services/">Shopify services list</a><a href="/app/">Open the app</a></div>
+      <div><h4>Tools</h4><a href="/shopify-store-audit-tool/">Shopify store audit tool</a><a href="/shopify-cold-email-tool/">Shopify cold email tool</a><a href="/find-shopify-store-owner-emails/">Find store owner emails</a><a href="/shopify-outreach-for-freelancers/">Outreach for freelancers</a></div>
+      <div><h4>Learn</h4><a href="/guides/">Guides</a><a href="/guides/how-to-pitch-shopify-store-owners/">How to pitch store owners</a><a href="/guides/shopify-cold-email-templates/">Cold email templates</a><a href="/guides/cold-emails-going-to-spam/">Emails going to spam?</a><a href="/guides/commission-based-partnership-shopify/">Commission-based deals</a><a href="/about/">About MeshCode</a></div>
+    </div>
+    <div class="made"><span>© 2026 NitroSend</span><span>Developed by <a href="https://x.com/meshcode2" target="_blank" rel="noopener">MeshCode</a></span></div>
+  </div>
+</footer>
+</body>
+</html>
